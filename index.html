@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Beam — The next‑gen smart lamp</title>
+  <meta name="description" content="Minimal product landing page with features, gallery and email capture."/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css"/>
+</head>
+<body>
+  <header class="wrap header">
+    <div class="brand">Beam</div>
+    <nav><a href="#features">Features</a><a href="#gallery">Gallery</a><a href="#early">Early Access</a></nav>
+  </header>
+
+  <section class="wrap hero">
+    <div class="copy">
+      <h1>Light that adapts to <span>you</span></h1>
+      <p>Beam learns your routine, changing warmth and brightness automatically for focus, rest, and everything between.</p>
+      <form id="early" class="inline-form">
+        <input type="email" name="email" placeholder="Enter your email" required />
+        <button type="submit">Join Waitlist</button>
+      </form>
+      <p id="msg" class="msg" aria-live="polite"></p>
+    </div>
+    <div class="hero-art">
+      <div class="orb"></div>
+      <div class="shadow"></div>
+    </div>
+  </section>
+
+  <section id="features" class="wrap features">
+    <article><h3>Smart Scenes</h3><p>Auto-brightness by time and activity.</p></article>
+    <article><h3>Energy Saver</h3><p>Optimizes power based on ambient light.</p></article>
+    <article><h3>App Control</h3><p>Adjust warmth and set routines in one tap.</p></article>
+  </section>
+
+  <section id="gallery" class="wrap gallery">
+    <div class="card tall"></div>
+    <div class="card"></div>
+    <div class="card wide"></div>
+  </section>
+
+  <footer class="wrap footer">© <span id="year"></span> Beam</footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
